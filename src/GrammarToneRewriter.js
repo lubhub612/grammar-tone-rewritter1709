@@ -293,7 +293,7 @@ const repurposeFormats = [
   { id: 'ad-copy', name: 'Ad Copy', icon: 'fa-ad' },
   { id: 'press-release', name: 'Press Release', icon: 'fa-bullhorn' },
   { id: 'whitepaper', name: 'Whitepaper', icon: 'fa-file-alt' },
-  { id: 'case-study', name: 'Case Study', icon: 'fa-chart-line' }
+  { id: 'caseStudy', name: 'Case Study', icon: 'fa-chart-line' }
 ];
 
 // Social media platforms
@@ -1364,7 +1364,7 @@ const generateContentIdeas = () => {
       newIdeas.push(
         {
           title: `Success Stories: How ${keywords[0] || 'Companies'} Are Achieving Great Results`,
-          type: 'case-study',
+          type: 'caseStudy',
           category: keywords[0] || 'business',
           description: `Inspiring examples of organizations that have successfully implemented ${keywords[0] || 'these strategies'}.`,
           effort: 'high',
@@ -2656,7 +2656,7 @@ const repurposeContent = () => {
       case 'whitepaper':
         repurposedText = repurposeForWhitepaper(inputText);
         break;
-      case 'case-study':
+      case 'caseStudy':
         repurposedText = repurposeForCaseStudy(inputText);
         break;
       default:
@@ -5426,7 +5426,7 @@ const getIdeaTypeIcon = (type) => {
     'tutorial': 'graduation-cap',
     'guide': 'book',
     'resource': 'toolbox',
-    'case-study': 'chart-line',
+    'caseStudy': 'chart-line',
     'analysis': 'search',
     'comparison': 'balance-scale'
   };

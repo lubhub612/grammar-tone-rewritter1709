@@ -1944,7 +1944,7 @@ footer {
 .idea-type.tutorial { background: #f9f0ff; color: #722ed1; }
 .idea-type.guide { background: #fff2e8; color: #fa541c; }
 .idea-type.resource { background: #e6fffb; color: #13c2c2; }
-.idea-type['case-study'] { background: #f0f5ff; color: #2f54eb; }
+.idea-type.caseStudy { background: #f0f5ff; color: #2f54eb; }
 .idea-type.analysis { background: #fcffe6; color: #a0d911; }
 .idea-type.comparison { background: #fff0f6; color: #eb2f96; }
 
